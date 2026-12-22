@@ -1,4 +1,3 @@
-
 name: GitOps CI/CD Pipeline
 
 on:
@@ -30,4 +29,4 @@ jobs:
 
       - name: Run Pytest
         run: |
-          pytest -v
+          pytest -m pytest -v
